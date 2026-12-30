@@ -1,0 +1,12 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "damikxlow-ctrl.simple_p1_viewer",
+    "name": "Simple P1 Viewer",
+    "version": "v1.0.0",
+    "developer": "damikxlow-ctrl",
+    "description": "Simple P1 button with click counter for 2.2091"
+}
